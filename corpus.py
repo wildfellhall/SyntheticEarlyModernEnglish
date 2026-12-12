@@ -13,6 +13,13 @@ corpus = [
   "https://www.gutenberg.org/cache/epub/2878/pg2878.txt",   #The Disguising at Hertford by John Lydgate
   "https://www.gutenberg.org/cache/epub/29552/pg29552.txt", #The Temple of Glass by John Lydgate
   "https://www.gutenberg.org/cache/epub/17400/pg17400.txt", #The Wright's Chaste Wife by active approximately 1462 of Cobsam Adam
+  "https://www.gutenberg.org/cache/epub/71162/pg71162.txt", #The complete works of John Gower, volume 2 : The English works by John Gower
+  "https://www.gutenberg.org/cache/epub/71433/pg71433.txt", #The complete works of John Gower, volume 3 : The English works by John Gower
+  "https://www.gutenberg.org/cache/epub/30851/pg30851.txt", #Fifteenth Century Prose and Verse by Alfred W. Pollard
+  "https://www.gutenberg.org/cache/epub/14568/pg14568.txt", #Sir Gawayne and the Green Knight by Richard Morris
+  "https://www.gutenberg.org/cache/epub/59997/pg59997.txt", #The Poetical Works of John Skelton, Volume 1 (of 2) by John Skelton
+  "https://www.gutenberg.org/cache/epub/43736/pg43736.txt", #Fourteenth Century Verse & Prose by Kenneth Sisam
+  
   
   # Late Modern English Works
 ]
