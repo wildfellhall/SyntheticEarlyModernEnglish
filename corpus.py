@@ -22,4 +22,10 @@ corpus = [
   
   
   # Late Modern English Works
+  "https://www.gutenberg.org/cache/epub/21811/pg21811.txt", #The Works of Lord Byron. Vol. 3 by Baron George Gordon Byron Byron
+  "https://www.gutenberg.org/cache/epub/20158/pg20158.txt", #The Works of Lord Byron. Vol. 4 by Baron George Gordon Byron Byron
+  "https://www.gutenberg.org/cache/epub/8861/pg8861.txt",   #The Works of Lord Byron, Vol. 1. Poetry by Baron George Gordon Byron Byron
+  "https://www.gutenberg.org/cache/epub/23475/pg23475.txt", #The Works of Lord Byron. Vol. 5 by Baron George Gordon Byron Byron
+  "https://www.gutenberg.org/cache/epub/25340/pg25340.txt", #The Works of Lord Byron. Vol. 2 by Baron George Gordon Byron Byron
+  "https://www.gutenberg.org/cache/epub/18762/pg18762.txt", #The Works of Lord Byron. Vol. 6 by Baron George Gordon Byron Byron
 ]
